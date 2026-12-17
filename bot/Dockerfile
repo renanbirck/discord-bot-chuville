@@ -13,7 +13,7 @@ COPY *.py /app
 RUN pip install --no-cache-dir --upgrade pip && \
     pip install --no-cache-dir \
         "discord-py==2.6.4" \
-        "aiohttp==3.13.0" \
+        "aiohttp==3.14.5" \
         "python-dotenv==1.2.2"
 
 CMD ["python", "bot_main.py"]
